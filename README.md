@@ -1,9 +1,8 @@
 📝 To-Do List Web App
-
 A simple and responsive To-Do List web app built using HTML, CSS, and JavaScript.
 It allows users to add, delete, and mark tasks as complete — all stored temporarily in the browser.
 
-🚀 Features
+🚀 Features :-
 
 ➕ Add new tasks easily
 
@@ -16,7 +15,7 @@ It allows users to add, delete, and mark tasks as complete — all stored tempor
 📱 Fully responsive for all devices
 
 
-🛠 Tech Stack
+🛠 Tech Stack :-
 
 HTML5 – structure
 
